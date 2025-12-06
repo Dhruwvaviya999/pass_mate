@@ -27,6 +27,10 @@ app.use(cors());
 
 connectToDB(); // Connect to the database when the server starts
 
+app.get("/health", (req, res) => {
+  res.send("OK")
+})
+
 // Get all passwords
 app.get("/", async (req, res) => {
   try {
